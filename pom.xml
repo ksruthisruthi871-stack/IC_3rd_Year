@@ -33,6 +33,7 @@
                         <include>JDBC.java</include>
                         <include>Hii.java</include>
                         <include>Hello1.java</include>
+                        <include>Main1.java</include>
                     </includes>
                 </configuration>
             </plugin>
