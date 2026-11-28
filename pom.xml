@@ -36,6 +36,7 @@
                         <include>Main2.java</include>
                         <include>Main3.java</include>
                         <include>Main4.java</include>
+                        <include>Main5.java</include>
                     </includes>
                 </configuration>
             </plugin>
